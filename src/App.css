@@ -1,0 +1,37 @@
+.app {
+  display: flex;
+}
+
+.sidebar {
+  width: 260px;
+  background: #0f172a;
+  color: white;
+  padding: 20px;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.stats {
+  margin-bottom: 20px;
+}
+
+.bus-list {
+  margin-top: 10px;
+}
+
+.bus-item {
+  padding: 10px;
+  margin: 5px 0;
+  background: #1e293b;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.bus-item:hover {
+  background: #334155;
+}
+
+.map {
+  height: 100vh;
+  width: 100%;
+}
